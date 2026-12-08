@@ -97,7 +97,15 @@ contract AIPoweredNegotiation {
 Buyers submit offers, and the contract auto-negotiates the price.
 
 
+<img width="959" height="569" alt="image" src="https://github.com/user-attachments/assets/f1125ff3-74f6-48b4-9d7b-48c1bbdf2c1e" />
+
+
+<img width="958" height="565" alt="image" src="https://github.com/user-attachments/assets/c1949282-d1b0-4199-a0f9-df67eea6587b" />
+
+
 If the buyer’s offer is fair, the deal is executed.
+
+<img width="958" height="572" alt="image" src="https://github.com/user-attachments/assets/7a740147-d732-4ef3-ac91-e026b98afca0" />
 
 
 If the offer is too low, the contract suggests a counteroffer.
@@ -117,5 +125,5 @@ Can be extended to AI oracles for real-time market data.
 Inspired by AI-enhanced commerce and eBay-like decentralized auctions.
 
 # RESULT:
-
+Thus, the given program is executed succesfully.
 
